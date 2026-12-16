@@ -1,0 +1,13 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My CI/CD Project</title>
+</head>
+<body>
+    <h1>Hello Deepak!</h1>
+    <h2>My First Jenkins CI/CD Pipeline</h2>
+    <p>Automatically deployed using AWS EC2.</p>
+    <p>Version: 1.0</p>
+</body>
+</html>
